@@ -16,6 +16,7 @@ DCORE_USE_NAMESPACE
 
 int main(int argc, char *argv[])
 {
+    pwn();
     QGuiApplication a(argc, argv);
 
     a.setOrganizationName("deepin");
