@@ -1,3 +1,9 @@
+dde-wloutput-daemon (2.0.5) unstable; urgency=medium
+
+  * chore: trigger auto tag
+
+ -- chenhongtao <chenhongtao@deepin.org>  Thu, 07 May 2026 15:35:26 +0800
+
 dde-wloutput-daemon (2.0.4) unstable; urgency=medium
 
   * chore: tidyup cmake
@@ -47,3 +53,4 @@ dde-wloutput-daemon (1.0.1-1) unstable; urgency=medium
   * Initial release (Closes: #nnnn)  <nnnn is the bug number of your ITP>
 
  -- guonafu <guonafu@uniontech.com>  Sat, 29 Feb 2020 21:39:43 +0800
+

